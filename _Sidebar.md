@@ -5,6 +5,9 @@
 
 ### WebViewの利用
 
+* 生体認証
+  * [生体認証](https://github.com/TenpoApp/WebView/wiki/生体認証)
+
 ### 導入サポート
 
 * [実装例](https://github.com/TenpoApp/WebView/wiki/実装例)
