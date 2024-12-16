@@ -9,12 +9,12 @@
 ```js
 $('#btn-user_id').on('click',function(){
     if (window.webkit) {
-        window.webkit.messageHandlers.app.postMessage('user_id');
+        window.webkit.messageHandlers.app.postMessage('uid');
     } else {
-        window.app.postMessage('user_id');
+        window.app.postMessage('uid');
     }
 });
-window.appUid = function(user_id){
-    // user_id取得処理
+window.appUid = function(uid){
+    // uid取得処理
 }
 ```
