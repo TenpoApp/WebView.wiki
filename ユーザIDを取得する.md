@@ -7,14 +7,15 @@
 ### JavaScript
 
 ```js
-$('#btn-user_id').on('click',function(){
+// ユーザIDを取得イベント
+$('#btn-uid').on('click',function(){
     if (window.webkit) {
         window.webkit.messageHandlers.app.postMessage('uid');
     } else {
         window.app.postMessage('uid');
     }
 });
+// ユーザID取得
 window.appUid = function(uid){
-    // uid取得処理
 }
 ```
