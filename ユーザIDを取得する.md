@@ -11,7 +11,7 @@ JavaScriptを使用してユーザIDを取得してください。
 ### JavaScript
 
 ```js
-// ユーザIDを取得イベント
+// ユーザID取得イベント
 $('#btn-uid').on('click',function(){
     if (window.webkit) {
         window.webkit.messageHandlers.app.postMessage('uid');
